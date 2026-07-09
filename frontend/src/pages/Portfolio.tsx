@@ -1,5 +1,4 @@
 import { Card, CardHeader, CardBody } from '../components/ui/Card'
-import { StatCard } from '../components/ui/StatCard'
 
 export default function Portfolio() {
   const holdings = [

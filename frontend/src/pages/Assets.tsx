@@ -1,4 +1,4 @@
-import { Card, CardHeader, CardBody } from '../components/ui/Card'
+import { Card, CardBody } from '../components/ui/Card'
 import { Button } from '../components/ui/Button'
 
 export default function Assets() {

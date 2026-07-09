@@ -5,7 +5,7 @@ import Dashboard from './pages/Dashboard'
 import Portfolio from './pages/Portfolio'
 import Assets from './pages/Assets'
 import Settings from './pages/Settings'
-import './App.css'
+import './index.css'
 
 const queryClient = new QueryClient({
   defaultOptions: {
