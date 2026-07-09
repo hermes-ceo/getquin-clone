@@ -101,3 +101,7 @@ logs
 .DS_Store
 ehthumbs.db
 Thumbs.db
+# Database files
+backend/app.db
+*.sqlite
+*.sqlite3
